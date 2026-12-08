@@ -141,4 +141,15 @@ settings:
         help_text: |
           The small line above the base currency, e.g. "Today's rates" or the name
           of the bureau. Defaults to "Exchange rates".
-      schema_version: 1
+      schema_version: 1  sentry_dsn:
+    type: secret
+    title: Sentry Client Key
+    optional: true
+    is_global: true
+    help_text: Sentry Client Key from Sentry SDK for error capturing.
+  sentry_dsn:
+    type: secret
+    title: Sentry Client Key
+    optional: true
+    is_global: true
+    help_text: Sentry Client Key from Sentry SDK for error capturing.
