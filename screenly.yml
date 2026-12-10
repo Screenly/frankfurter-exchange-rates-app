@@ -142,3 +142,14 @@ settings:
           The small line above the base currency, e.g. "Today's rates" or the name
           of the bureau. Defaults to "Exchange rates".
       schema_version: 1
+  sentry_dsn:
+    type: secret
+    title: Sentry DSN
+    optional: true
+    is_global: true
+    help_text:
+      properties:
+        help_text: |
+          Enter your Sentry DSN to enable error tracking and monitoring.
+        type: string
+      schema_version: 1

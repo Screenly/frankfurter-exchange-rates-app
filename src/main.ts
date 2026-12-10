@@ -4,6 +4,7 @@ import {
   getSettingWithDefault,
   readEdgeAppCache,
   setupErrorHandling,
+  setupSentry,
   setupTheme,
   signalReady,
   writeEdgeAppCache,
@@ -319,6 +320,7 @@ async function load(settings: Settings): Promise<Shown> {
 }
 
 document.addEventListener('DOMContentLoaded', async () => {
+  setupSentry('frankfurter-exchange-rates-app')
   setupErrorHandling()
   setupTheme()
   applyTheme()
